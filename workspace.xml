@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0c295cde-9978-41bb-a203-aa4613e59118" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3711321824589275" />
+      <entry key="MS500" value="1.9991852616761498" />
+      <entry key="S2" value="3.7863596694248476" />
+      <entry key="S5" value="5.232213997501311" />
+      <entry key="S10" value="6.40679228353536" />
+      <entry key="S30" value="8.50381847671298" />
+      <entry key="S60" value="13.12216065682643" />
+      <entry key="M2" value="22.328233313961636" />
+      <entry key="M5" value="42.15293763308861" />
+      <entry key="M10" value="67.87595668773382" />
+      <entry key="M15" value="86.13073020569053" />
+      <entry key="M30" value="116.37539237073754" />
+      <entry key="H1" value="139.57676955539398" />
+      <entry key="H2" value="154.3629745271136" />
+      <entry key="H4" value="162.78230293523134" />
+      <entry key="D1" value="170.40412763284797" />
+      <entry key="W1" value="171.77050093523147" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="8.017391329164177E-225" />
+      <entry key="S5" value="3.2560007740823996E-90" />
+      <entry key="S10" value="2.5192212402975206E-45" />
+      <entry key="S30" value="2.1542794444194383E-15" />
+      <entry key="S60" value="6.676445481070104E-8" />
+      <entry key="M2" value="4.174290105476484E-4" />
+      <entry key="M5" value="0.10876652637456494" />
+      <entry key="M10" value="0.9348623146585338" />
+      <entry key="M15" value="2.1457159757435216" />
+      <entry key="M30" value="5.390153549845532" />
+      <entry key="H1" value="8.875753840084567" />
+      <entry key="H2" value="11.501459422392694" />
+      <entry key="H4" value="13.124317051313911" />
+      <entry key="D1" value="14.668123484064907" />
+      <entry key="W1" value="14.952093287834915" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3429146832061423" />
+      <entry key="MS500" value="1.9892292674393652" />
+      <entry key="S2" value="3.7758345171706065" />
+      <entry key="S5" value="5.225474954864503" />
+      <entry key="S10" value="6.402741962720478" />
+      <entry key="S30" value="8.502127307144713" />
+      <entry key="S60" value="13.120814566669683" />
+      <entry key="M2" value="22.3274264513256" />
+      <entry key="M5" value="42.25956851624736" />
+      <entry key="M10" value="68.8042097172045" />
+      <entry key="M15" value="88.26647873039569" />
+      <entry key="M30" value="121.75295011569516" />
+      <entry key="H1" value="148.44207445077754" />
+      <entry key="H2" value="165.85763357834912" />
+      <entry key="H4" value="175.90273082406634" />
+      <entry key="D1" value="185.0715252013987" />
+      <entry key="W1" value="186.72248847582833" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Ms9l6qdRChM62v7GOur0rQ0la6" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.dz_2Java [:org.example.Main.main()].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/Катюша/IdeaProjects/dz_2Java/src/main/java/org/example/Main.java"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="Homework_02(1)" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="Homework_02(1)" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0c295cde-9978-41bb-a203-aa4613e59118" name="Changes" comment="" />
+      <created>1796128557378</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796128557378</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
